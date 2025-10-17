@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Líder Boss - Sistema de Abordagem Profissional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="./assets/star.png" alt="Star Icon" class="star-icon">
+            <h1>Líder Boss</h1>
+            <p>Sistema de Abordagem Profissional</p>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="card">
+                <div class="card-header">
+                    <img src="./assets/users.png" alt="Users Icon" class="icon">
+                    <h2>Contatos</h2>
+                </div>
+                <p>Cole a lista de contatos (20 por vez recomendado)</p>
+                <textarea id="contact-list" placeholder="Cole os contatos aqui..."></textarea>
+                <button id="extract-numbers-btn">Extrair Números (<span id="number-count">0</span>)</button>
+            </section>
+            <section class="card">
+                <div class="card-header">
+                    <img src="./assets/chat.png" alt="Chat Icon" class="icon">
+                    <h2>Configuração</h2>
+                </div>
+                <div class="form-group">
+                    <label for="first-name">Primeiro Nome</label>
+                    <input type="text" id="first-name" placeholder="Seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="segment">Segmento de Atuação</label>
+                    <select id="segment">
+                        <option value="">Selecione seu segmento</option>
+                        <option value="salao-beleza">Salão de Beleza</option>
+                        <option value="barbearia">Barbearia</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="intention">Intenção</label>
+                    <select id="intention">
+                        <option value="">Qual sua intenção?</option>
+                        <option value="grupo-vip">Grupo VIP</option>
+                        <option value="renda-extra">Renda Extra</option>
+                        <option value="parceria">Parceria</option>
+                        <option value="lead-frio">Lead Frio</option>
+                    </select>
+                </div>
+                <button id="generate-scripts-btn">Gerar Scripts</button>
+                <button id="copy-all-btn">Copiar Todos</button>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>Made with Manus</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
